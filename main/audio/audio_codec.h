@@ -1,5 +1,5 @@
-#ifndef _AUDIO_CODEC_H
-#define _AUDIO_CODEC_H
+#ifndef XIAOZHI_AUDIO_CODEC_H_
+#define XIAOZHI_AUDIO_CODEC_H_
 
 #include <freertos/FreeRTOS.h>
 #include <freertos/event_groups.h>
@@ -58,4 +58,4 @@ protected:
     virtual int Write(const int16_t* data, int samples) = 0;
 };
 
-#endif // _AUDIO_CODEC_H
+#endif  // XIAOZHI_AUDIO_CODEC_H_
