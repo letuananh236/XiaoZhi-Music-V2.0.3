@@ -9,14 +9,6 @@ set(PROJECT_VER "2.0.3")
 # Add this line to disable the specific warning
 add_compile_options(-Wno-missing-field-initializers)
 
-if(NOT DEFINED ENV{IDF_PATH})
-    message(FATAL_ERROR "IDF_PATH environment variable is not set. "
-                        "Please export IDF_PATH to the root of the ESP-IDF SDK before configuring the project.")
-elseif(NOT EXISTS "$ENV{IDF_PATH}/tools/cmake/project.cmake")
-    message(FATAL_ERROR "IDF_PATH ('$ENV{IDF_PATH}') does not contain tools/cmake/project.cmake. "
-                        "Ensure ESP-IDF is installed correctly and IDF_PATH points to its root directory.")
-endif()
-
 include($ENV{IDF_PATH}/tools/cmake/project.cmake)
 project(xiaozhi)
 
